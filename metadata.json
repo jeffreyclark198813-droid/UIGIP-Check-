@@ -1,0 +1,8 @@
+{
+  "name": " USGIP Dashboard Maximum ",
+  "description": "Unified Streaming Graph Intelligence Platform (USGIP v3.0) - A spatiotemporal streaming graph intelligence simulator with real-time spatial visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

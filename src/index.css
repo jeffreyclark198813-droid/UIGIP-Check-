@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+.leaflet-container {
+  font-family: inherit;
+}
+
+.custom-popup .leaflet-popup-content-wrapper {
+  background: #171717;
+  color: #d4d4d4;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  padding: 0;
+}
+
+.custom-popup .leaflet-popup-tip {
+  background: #171717;
+  border: 1px solid #262626;
+}
